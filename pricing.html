@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing | York Web Creations</title>
+  <meta name="description" content="Affordable website design packages for small businesses. Basic from $399.99, Premium from $499.99.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    @keyframes blob {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      33% { transform: translate(30px, -50px) scale(1.1); }
+      66% { transform: translate(-20px, 20px) scale(0.9); }
+    }
+    @keyframes fade-in {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fade-in-up {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-blob { animation: blob 7s infinite; }
+    .animate-fade-in { animation: fade-in 0.6s ease-out; }
+    .animate-fade-in-up { animation: fade-in-up 0.6s ease-out; }
+    .animation-delay-200 { animation-delay: 0.2s; opacity: 0; animation-fill-mode: forwards; }
+    .animation-delay-2000 { animation-delay: 2s; }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="bg-white border-b border-[#E5EDF5] sticky top-0 z-50 shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-12 h-12 bg-gradient-to-br from-[#4460A0] to-[#6044A0] rounded-xl flex items-center justify-center transform group-hover:rotate-6 transition-transform">
+          <i class="fas fa-code text-white text-xl"></i>
+        </div>
+        <div><div class="text-xl font-bold text-[#1A1A1A]">York Web Creations</div>
+          <div class="text-xs text-[#888888]">Professional Web Design</div>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-8">
+        <a href="index.html" class="text-[#1A1A1A] hover:text-[#4460A0] font-medium">Home</a>
+        <a href="our-work.html" class="text-[#1A1A1A] hover:text-[#4460A0] font-medium">Our Work</a>
+        <a href="pricing.html" class="text-[#1A1A1A] hover:text-[#4460A0] font-medium">Pricing</a>
+        <a href="contact.html" class="bg-[#4460A0] hover:bg-[#365080] text-white px-6 py-3 rounded-lg font-semibold">Contact Us</a>
+      </nav>
+      <button class="lg:hidden text-[#1A1A1A] text-2xl" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="lg:hidden hidden bg-white border-t border-[#E5EDF5]">
+    <div class="px-4 py-6 space-y-4">
+      <a href="index.html" class="block text-[#1A1A1A] py-2">Home</a>
+      <a href="our-work.html" class="block text-[#1A1A1A] py-2">Our Work</a>
+      <a href="pricing.html" class="block text-[#1A1A1A] py-2">Pricing</a>
+      <a href="contact.html" class="block bg-[#4460A0] text-white px-6 py-3 rounded-lg text-center">Contact Us</a>
+    </div>
+  </div>
+</header>
+
+<!-- PRICING HERO -->
+<section class="bg-gradient-to-br from-[#1A1A1A] via-[#2A2A4A] to-[#4460A0] py-20 lg:py-32 relative overflow-hidden">
+  <div class="absolute inset-0 opacity-20">
+    <div class="absolute top-20 left-10 w-72 h-72 bg-[#4460A0] rounded-full mix-blend-multiply filter blur-3xl animate-blob"></div>
+    <div class="absolute top-40 right-10 w-72 h-72 bg-[#A04460] rounded-full mix-blend-multiply filter blur-3xl animate-blob animation-delay-2000"></div>
+  </div>
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-6 py-2 mb-6 animate-fade-in">
+        <i class="fas fa-tag text-white"></i>
+        <span class="text-white text-sm font-semibold">Transparent Pricing</span>
+      </div>
+      <h1 class="text-5xl sm:text-6xl font-bold text-white mb-6 font-[Poppins] animate-fade-in-up">
+        Simple, <span class="bg-gradient-to-r from-[#44A060] to-[#A04460] bg-clip-text text-transparent">Affordable</span> Pricing
+      </h1>
+      <p class="text-xl text-gray-300 max-w-3xl mx-auto animate-fade-in-up animation-delay-200">
+        Choose the perfect package for your business. No hidden fees, no surprises.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING CARDS -->
+<section class="bg-white py-20 lg:py-32">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 max-w-5xl mx-auto">
+      
+      <!-- Basic Package -->
+      <div class="group relative bg-gradient-to-br from-white to-[#E5EDF5] border-2 border-[#E5EDF5] rounded-3xl p-8 lg:p-10 hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2">
+        <div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-[#4460A0]/10 to-transparent rounded-bl-full"></div>
+        <div class="relative">
+          <div class="inline-flex items-center gap-2 bg-[#4460A0]/10 text-[#4460A0] px-4 py-2 rounded-full text-sm font-bold mb-6">
+            <i class="fas fa-bolt"></i><span>BASIC</span>
+          </div>
+          <div class="mb-8">
+            <div class="flex items-baseline gap-2 mb-2">
+              <span class="text-5xl sm:text-6xl font-bold text-[#1A1A1A] font-[Poppins]">$399</span>
+              <span class="text-2xl text-[#888888]">.99</span>
+            </div>
+            <div class="flex items-center gap-2 text-[#888888]">
+              <i class="fas fa-clock text-[#4460A0]"></i>
+              <span class="font-semibold">3-4 Days Delivery</span>
+            </div>
+          </div>
+          <p class="text-[#888888] text-lg mb-8 leading-relaxed">Perfect for small businesses that need a professional online presence quickly</p>
+          <ul class="space-y-4 mb-10">
+            <li class="flex items-start gap-3"><div class="w-6 h-6 bg-[#4460A0]/10 rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check text-[#4460A0] text-sm"></i></div><span class="text-[#1A1A1A]"><strong>Single Page</strong> Website Design</span></li>
+            <li class="flex items-start gap-3"><div class="w-6 h-6 bg-[#4460A0]/10 rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check text-[#4460A0] text-sm"></i></div><span class="text-[#1A1A1A]"><strong>Mobile Responsive</strong> Design</span></li>
+            <li class="flex items-start gap-3"><div class="w-6 h-6 bg-[#4460A0]/10 rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check text-[#4460A0] text-sm"></i></div><span class="text-[#1A1A1A]"><strong>Contact Form</strong> Integration</span></li>
+            <li class="flex items-start gap-3"><div class="w-6 h-6 bg-[#4460A0]/10 rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check text-[#4460A0] text-sm"></i></div><span class="text-[#1A1A1A]"><strong>SEO Optimization</strong></span></li>
+            <li class="flex items-start gap-3"><div class="w-6 h-6 bg-[#4460A0]/10 rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check text-[#4460A0] text-sm"></i></div><span class="text-[#1A1A1A]"><strong>Fast Loading</strong> Performance</span></li>
+            <li class="flex items-start gap-3"><div class="w-6 h-6 bg-[#4460A0]/10 rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check text-[#4460A0] text-sm"></i></div><span class="text-[#1A1A1A]"><strong>Social Media</strong> Links</span></li>
+            <li class="flex items-start gap-3"><div class="w-6 h-6 bg-[#4460A0]/10 rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check text-[#4460A0] text-sm"></i></div><span class="text-[#1A1A1A]"><strong>Free</strong> Stock Images</span></li>
+            <li class="flex items-start gap-3"><div class="w-6 h-6 bg-[#4460A0]/10 rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check text-[#4460A0] text-sm"></i></div><span class="text-[#1A1A1A]"><strong>1 Round</strong> of Revisions</span></li>
+          </ul>
+          <a href="contact.html" class="group/btn w-full inline-flex items-center justify-center gap-2 bg-[#4460A0] hover:bg-[#365080] text-white px-8 py-4 rounded-xl font-bold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg">
+            <span>Get Started</span>
+            <i class="fas fa-arrow-right group-hover/btn:translate-x-1 transition-transform"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Premium Package -->
+      <div class="group relative bg-gradient-to-br from-[#4460A0] to-[#6044A0] rounded-3xl p-8 lg:p-10 transform scale-105 hover:scale-110 transition-all duration-500 shadow-2xl">
+        <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+          <div class="bg-gradient-to-r from-yellow-400 to-yellow-300 text-[#1A1A1A] px-6 py-2 rounded-full text-sm font-bold shadow-lg flex items-center gap-2">
+            <i class="fas fa-star"></i><span>MOST POPULAR</span>
+          </div>
+        </div>
+        <div class="relative text-white">
+          <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md text-white px-4 py-2 rounded-full text-sm font-bold mb-6 mt-4">
+            <i class="fas fa-crown"></i><span>PREMIUM</span>
+          </div>
+          <div class="mb-8">
+            <div class="flex items-baseline gap-2 mb-2">
+              <span class="text-5xl sm:text-6xl font-bold font-[Poppins]">$499</span>
+              <span class="text-2xl opacity-80">.99</span>
+            </div>
+            <div class="flex items-center gap-2 opacity-90">
+              <i class="fas fa-clock text-yellow-300"></i>
+              <span class="font-semibold">4-7 Days Delivery</span>
+            </div>
+          </div>
+          <p class="text-white/90 text-lg mb-8 leading-relaxed">Everything in Basic plus advanced features and multiple pages</p>
+          <ul class="space-y-4 mb-10">
+            <li class="flex items-start gap-3"><div class="w-6 h-6 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check text-yellow-300 text-sm"></i></div><span><strong>Everything in Basic</strong></span></li>
+            <li class="flex items-start gap-3"><div class="w-6 h-6 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check text-yellow-300 text-sm"></i></div><span><strong>Up to 5 Pages</strong> (Home, About, Services, Portfolio, Contact)</span></li>
+            <li class="flex items-start gap-3"><div class="w-6 h-6 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check text-yellow-300 text-sm"></i></div><span><strong>Advanced Animations</strong> & Effects</span></li>
+            <li class="flex items-start gap-3"><div class="w-6 h-6 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check text-yellow-300 text-sm"></i></div><span><strong>Custom Graphics</strong> & Icons</span></li>
+            <li class="flex items-start gap-3"><div class="w-6 h-6 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check text-yellow-300 text-sm"></i></div><span><strong>Image Gallery</strong> or Slider</span></li>
+            <li class="flex items-start gap-3"><div class="w-6 h-6 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check text-yellow-300 text-sm"></i></div><span><strong>Google Maps</strong> Integration</span></li>
+            <li class="flex items-start gap-3"><div class="w-6 h-6 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check text-yellow-300 text-sm"></i></div><span><strong>Social Media</strong> Integration</span></li>
+            <li class="flex items-start gap-3"><div class="w-6 h-6 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check text-yellow-300 text-sm"></i></div><span><strong>2 Rounds</strong> of Revisions</span></li>
+            <li class="flex items-start gap-3"><div class="w-6 h-6 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center flex-shrink-0 mt-1"><i class="fas fa-check text-yellow-300 text-sm"></i></div><span><strong>Priority Support</strong></span></li>
+          </ul>
+          <a href="contact.html" class="group/btn w-full inline-flex items-center justify-center gap-2 bg-white text-[#4460A0] px-8 py-4 rounded-xl font-bold text-lg hover:bg-[#E5EDF5] transition-all duration-300 transform hover:scale-105 shadow-2xl">
+            <span>Get Started</span>
+            <i class="fas fa-arrow-right group-hover/btn:translate-x-1 transition-transform"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="bg-[#F8F9FA] py-20">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold text-[#1A1A1A] mb-4 font-[Poppins]">Frequently Asked Questions</h2>
+      <p class="text-xl text-[#888888]">Everything you need to know about our services</p>
+    </div>
+    <div class="max-w-3xl mx-auto" data-landingsite-faq="">
+      <div class="bg-white rounded-xl mb-4 shadow-sm hover:shadow-md transition-shadow" data-landingsite-faq-item="">
+        <button class="w-full px-6 py-5 text-left flex items-center justify-between gap-4" data-landingsite-faq-question="">
+          <span class="font-bold text-lg text-[#1A1A1A]">What's included in the price?</span>
+          <i class="fas fa-chevron-down text-[#4460A0] transition-transform"></i>
+        </button>
+        <div class="px-6 pb-5 text-[#888888] leading-relaxed" data-landingsite-faq-answer="">
+          <p>The price includes everything listed in your chosen package - design, development, content integration, SEO optimization, and support during the project. There are no hidden fees or surprise charges.</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl mb-4 shadow-sm hover:shadow-md transition-shadow" data-landingsite-faq-item="">
+        <button class="w-full px-6 py-5 text-left flex items-center justify-between gap-4" data-landingsite-faq-question="">
+          <span class="font-bold text-lg text-[#1A1A1A]">How does the process work?</span>
+          <i class="fas fa-chevron-down text-[#4460A0] transition-transform"></i>
+        </button>
+        <div class="px-6 pb-5 text-[#888888] leading-relaxed" data-landingsite-faq-answer="">
+          <p>After you contact us, we'll schedule a consultation to discuss your needs. Then we create your website, send it for your review, make revisions based on your feedback, and deliver the final product within the specified timeframe.</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl mb-4 shadow-sm hover:shadow-md transition-shadow" data-landingsite-faq-item="">
+        <button class="w-full px-6 py-5 text-left flex items-center justify-between gap-4" data-landingsite-faq-question="">
+          <span class="font-bold text-lg text-[#1A1A1A]">Do you provide hosting?</span>
+          <i class="fas fa-chevron-down text-[#4460A0] transition-transform"></i>
+        </button>
+        <div class="px-6 pb-5 text-[#888888] leading-relaxed" data-landingsite-faq-answer="">
+          <p>Yes! We can help you set up hosting, or we can deploy your website to your existing hosting provider. We'll guide you through the entire process to ensure a smooth launch.</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl mb-4 shadow-sm hover:shadow-md transition-shadow" data-landingsite-faq-item="">
+        <button class="w-full px-6 py-5 text-left flex items-center justify-between gap-4" data-landingsite-faq-question="">
+          <span class="font-bold text-lg text-[#1A1A1A]">Can I update my website after launch?</span>
+          <i class="fas fa-chevron-down text-[#4460A0] transition-transform"></i>
+        </button>
+        <div class="px-6 pb-5 text-[#888888] leading-relaxed" data-landingsite-faq-answer="">
+          <p>Absolutely! We provide training on how to make basic updates. For more complex changes, we offer ongoing support and maintenance packages to keep your website fresh and up-to-date.</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl mb-4 shadow-sm hover:shadow-md transition-shadow" data-landingsite-faq-item="">
+        <button class="w-full px-6 py-5 text-left flex items-center justify-between gap-4" data-landingsite-faq-question="">
+          <span class="font-bold text-lg text-[#1A1A1A]">What if I need more pages than what's included?</span>
+          <i class="fas fa-chevron-down text-[#4460A0] transition-transform"></i>
+        </button>
+        <div class="px-6 pb-5 text-[#888888] leading-relaxed" data-landingsite-faq-answer="">
+          <p>No problem! We can add additional pages for a reasonable fee. Contact us to discuss your specific needs and we'll provide a custom quote.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="bg-gradient-to-br from-[#4460A0] to-[#6044A0] py-20">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <div class="bg-white/10 backdrop-blur-lg border border-white/20 rounded-3xl p-12">
+      <h2 class="text-4xl sm:text-5xl font-bold text-white mb-6 font-[Poppins]">Ready to Get Started?</h2>
+      <p class="text-xl text-white/90 mb-10">Let's bring your vision to life with a stunning website</p>
+      <a href="contact.html" class="group inline-flex items-center gap-2 bg-white text-[#4460A0] px-10 py-5 rounded-xl font-bold text-lg hover:bg-[#E5EDF5] transition-all duration-300 transform hover:scale-105 shadow-2xl">
+        <i class="fas fa-comments"></i>
+        <span>Contact Us Now</span>
+        <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+      </a>
+      <div class="mt-10 pt-8 border-t border-white/20">
+        <div class="flex flex-wrap justify-center items-center gap-6 text-white/80 text-sm">
+          <div class="flex items-center gap-2"><i class="fas fa-shield-alt text-[#44A060]"></i><span>Satisfaction Guaranteed</span></div>
+          <div class="flex items-center gap-2"><i class="fas fa-bolt text-yellow-400"></i><span>Fast Delivery</span></div>
+          <div class="flex items-center gap-2"><i class="fas fa-award text-[#A04460]"></i><span>Professional Quality</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-[#1A1A1A] text-white py-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 bg-gradient-to-br from-[#4460A0] to-[#6044A0] rounded-lg flex items-center justify-center"><i class="fas fa-code text-white"></i></div>
+          <div class="text-lg font-bold">York Web Creations</div>
+        </div>
+        <p class="text-gray-400 text-sm">Professional web design for small businesses.</p>
+      </div>
+      <div><h3 class="font-bold text-lg mb-4">Quick Links</h3>
+        <ul class="space-y-2">
+          <li><a href="index.html" class="text-gray-400 hover:text-white">Home</a></li>
+          <li><a href="our-work.html" class="text-gray-400 hover:text-white">Our Work</a></li>
+          <li><a href="pricing.html" class="text-gray-400 hover:text-white">Pricing</a></li>
+          <li><a href="contact.html" class="text-gray-400 hover:text-white">Contact</a></li>
+        </ul>
+      </div>
+      <div><h3 class="font-bold text-lg mb-4">Services</h3>
+        <ul class="space-y-2 text-gray-400"><li>Web Design</li><li>Mobile Optimization</li><li>SEO Services</li></ul>
+      </div>
+      <div><h3 class="font-bold text-lg mb-4">Contact</h3>
+        <ul class="space-y-3">
+          <li><a href="sms:410-762-9757" class="flex items-center gap-2 text-gray-400 hover:text-white"><i class="fas fa-mobile-alt text-[#44A060]"></i><span>(410) 762-9757</span></a></li>
+          <li><a href="mailto:kaythomasq7@gmail.com" class="flex items-center gap-2 text-gray-400 hover:text-white"><i class="fas fa-envelope text-[#4460A0]"></i><span>kaythomasq7@gmail.com</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pt-8 border-t border-gray-800 flex flex-col sm:flex-row justify-between">
+      <p class="text-gray-400 text-sm">© 2024 York Web Creations. All rights reserved.</p>
+      <div class="flex gap-4 mt-4 sm:mt-0">
+        <a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a>
+        <a href="#" class="text-gray-400 hover:text-white">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
